@@ -1,0 +1,5 @@
+@REM python src/run_badcase_human_tagger.py resources\output\cot_result-gpt5\eval_gpt-5_eee_bench.json resources\output_human_tagger\cot_result-gpt5\eval_gpt-5_eee_bench.json
+@REM python src/run_badcase_human_tagger.py resources\output\cot_result-gpt5\eval_gpt-5_mathvision.json resources\output_human_tagger\cot_result-gpt5\eval_gpt-5_mathvision.json
+@REM python src/run_badcase_human_tagger.py resources\output\cot_result-gpt5\eval_gpt-5_phyx.json resources\output_human_tagger\cot_result-gpt5\eval_gpt-5_phyx.json
+@REM python src/run_badcase_human_tagger.py resources\output\cot_result-gpt5\eval_gpt-5_sciverse_biology.json resources\output_human_tagger\cot_result-gpt5\eval_gpt-5_sciverse_biology.json
+@REM python src/run_badcase_human_tagger.py resources\output\cot_result-gpt5\eval_gpt-5_sciverse_chemistry.json resources\output_human_tagger\cot_result-gpt5\eval_gpt-5_sciverse_chemistry.json

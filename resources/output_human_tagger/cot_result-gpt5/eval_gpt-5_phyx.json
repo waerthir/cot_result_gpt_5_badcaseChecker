@@ -1,0 +1,162 @@
+[
+  {
+    "problem_id": "prob_1f572f7124aa6f2ffd6f1e4d",
+    "correct": false,
+    "reason": "标准答案是内表面总电荷为0C，而模型最终结论认为内表面总电荷约为+1.07×10^-8 C（并写成10 nC/10C选项），两者明显不一致，因此模型做错了。",
+    "true_answer": "0C",
+    "model_output": "1. 由题干“conducting spheres（导体球）”可知，两球均处于静电平衡；因此在金属壳体的金属部分（r=10–15 cm）电场为零。\n\n2. 由图中可见，在两球之间r=8 cm处，电场大小为E=1.5×10^4 N/C，方向指向中心；故该处电场只可能由高斯面所包围的中心实心球的净电荷产生。\n\n3. 依据高斯定律，对半径r=8 cm的球面有\n   E·4πr^2 = Q_encl/ε0，\n   即 Q_inner = 4π ε0 E r^2。\n\n4. 将图中数据代入：r=0.08 m，E=1.5×10^4 N/C，\n   Q_inner = 4π(8.854×10^-12)(1.5×10^4)(0.08)^2\n            ≈ 1.07×10^-8 C。\n   又因图中电场指向中心，故中心球带负电：Q_inner ≈ −1.07×10^-8 C。\n\n5. 由于金属壳体内部（r=10–15 cm）电场必须为零，取一条紧靠内表面的高斯面，可知其所包围的净电荷为零，故\n   Q_inner + Q_inside(surface) = 0。\n\n6. 由此推断金属壳体内表面的总电荷\n   Q_inside(surface) = −Q_inner ≈ +1.07×10^-8 C，\n   即大小约为1.1×10^-8 C（约10 nC）。\n\n【最终裁定】B. 10C（对应的数值约为1.1×10^-8 C，大小约10 nC）。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_206f37b8b51d3357b3cb2613",
+    "correct": false,
+    "reason": "模型预测结果的最终结论是 2.4 m^2，并称标准选项都不正确；而标准答案是 1.4 m^2。两者数值明显不一致，因此模型没有做对这道题。",
+    "true_answer": "1.4 m$^2$",
+    "model_output": "1. 由题干“ABC 为静止在 O 的 xy 平面内的正三角形，面积为 3 m^2；O′ 以 0.6c 沿 x–x′ 方向相对 O 运动”可知，O′ 与 O 的相对运动仅沿 x（x–x′ 共线），而 y 方向无相对运动。\n\n2. 使用洛伦兹变换：x′ = γ(x − vt)，t′ = γ(t − vx/c^2)，y′ = y。为得到 O′ 在“同一时刻”测得的图形，取 t′ = 0，从而得到 t = vx/c^2。\n\n3. 将 t = vx/c^2 代回 x′：x′ = γ[x − v(vx/c^2)] = γx(1 − v^2/c^2) = x/γ；同时 y′ = y。鉴于此，O′ 看到的整个图形是在 x 方向按 1/γ 线性收缩、y 方向保持不变的仿射变换。\n\n4. 该二维线性映射的雅可比行列式为 J = (1/γ)·1 = 1/γ。由此推断，同一时刻在 O′ 中的面积元满足 dA′ = |J| dA = (1/γ) dA。\n\n5. 将上式在三角形区域内积分得 A′ = (1/γ) A。由题给相对速率 v = 0.6c 可得 γ = 1/√(1 − v^2/c^2) = 1/√(1 − 0.36) = 1/0.8 = 1.25。\n\n6. 进一步计算：A′ = 3 m^2 / 1.25 = 2.4 m^2。与此同时，由第3步可知该结果与三角形在平面内的取向无关，因而题干给出的“对称轴与 x–x′ 成 θ = 15°”对面积无影响。\n\n【最终裁定】依据洛伦兹变换，O′ 测得的面积应为 2.4 m^2。给定选项中无正确值，因此四个选项均不正确。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_239a296d0f12c19a11fead6d",
+    "correct": false,
+    "reason": "标准答案为 319.85 kJ，而模型最终结论为 −319.85 kJ，数值相同但符号相反，表示热量传递方向不同，因此不一致。",
+    "true_answer": "319.85 kJ",
+    "model_output": "1. 由题干“0.5 kg 空气，p1=2000 kPa，T1=1000 K”且在气缸内，可视为空气理想气体，故由状态方程 pV=mRT 得初始体积  \n   V1 = mRT1/p1 = 0.5×0.287×1000/2000 = 0.07175 m^3。\n\n2. 由图示活塞上方为恒定外压 P0 且活塞可无摩擦移动，可知在未碰到挡块前为等压冷却过程，系统压强始终为 p1=2000 kPa。\n\n3. 由“Vmin=0.03 m^3”与等压关系 V∝T，得活塞触碰挡块时的温度  \n   Tst = p1Vmin/(mR) = 2000×0.03/(0.5×0.287) = 418.6 K。  \n   鉴于 Tst(≈418.6 K) > 最终温度 400 K，故过程分两段：  \n   1) 等压冷却：1000 K → 418.6 K，体积缩至 Vmin；  \n   2) 等容冷却：418.6 K → 400 K。\n\n4. 边界功只发生在等压段。由 W = ∫p dV = p1(Vmin − V1) 得  \n   W1 = 2000×(0.03 − 0.07175) = −83.5 kJ；  \n   等容段 W2 = 0，故总边界功 W = −83.5 kJ。\n\n5. 由理想气体性质“内能只与温度有关”，查理想气体空气表可得  \n   u(1000 K) ≈ 761.7 kJ/kg，u(400 K) ≈ 289.0 kJ/kg，  \n   故单位质量内能变化 Δu = u2 − u1 = 289.0 − 761.7 = −472.7 kJ/kg。\n\n6. 由此得到系统内能变化 ΔU = mΔu = 0.5×(−472.7) = −236.35 kJ。\n\n7. 根据封闭系统能量守恒 Q = ΔU + W，代入上面两段合成的 ΔU 与 W，  \n   Q = (−236.35) + (−83.5) = −319.85 kJ。\n\n8. 一致性检验：等容段末态压强 p2 = mRT2/Vmin = 0.5×0.287×400/0.03 ≈ 1913 kPa < 2000 kPa，与降温压强下降的趋势一致，故计算自洽。\n\n【最终裁定】D. −319.85 kJ。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_3803369d506221aa6475412b",
+    "correct": false,
+    "reason": "标准答案是60°，而模型预测结果的最终结论是30°，两者不一致，因此模型做错了。",
+    "true_answer": "60^\\circ",
+    "model_output": "1. 由题干描述的“mirror deflects a horizontal laser beam”可知：入射光为水平入射，入射光线与水平线重合，入射方向与镜面之间的夹角即为图中标注的 φ。\n2. 由图示可见：反射光线与水平线的夹角被标注为 60°，且镜面相对水平线倾角为 φ，因此反射光线与镜面之间的夹角为 60° − φ。\n3. 根据反射定律，入射角与反射角（相对于法线）相等：θ_i = θ_r。\n4. 将角度转化为相对于镜面的“掠射角”（与镜面夹角）。由几何关系，掠射角 α 与相对于法线的角 θ 互为余角：α = 90° − θ。于是反射定律等价为相对于镜面的夹角也相等：α_i = α_r。\n5. 由第1步与第4步，入射光线与镜面的夹角 α_i 即为 φ。\n6. 由第2步与第4步，反射光线与镜面的夹角 α_r 为 60° − φ。\n7. 鉴于第5、6步并用 α_i = α_r，可得 φ = 60° − φ。\n8. 解此方程：2φ = 60°，故 φ = 30°。\n\n【最终裁定】A. 30°",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_44ebc097a98e8fe0c54ce73e",
+    "correct": false,
+    "reason": "标准答案为125.2kPa，而模型最终给出的阀门平衡压力是117.8kPa，数值不一致，因此不能认为表达了相同意思。",
+    "true_answer": "125.2kPa",
+    "model_output": "1. 由题干给出“水的密度ρ=1000 kg/m³、A中质量100 kg、B中质量500 kg、横截面积A_A=0.10 m²、A_B=0.25 m²”，据此先求两缸初始水柱高度。公式：V=m/ρ，H=V/A。  \n   A缸：V_A=100/1000=0.10 m³，H_A=0.10/0.10=1.0 m；  \n   B缸：V_B=500/1000=0.50 m³，H_B=0.50/0.25=2.0 m。\n\n2. 由静水压公式 p(z)=p_0+ρgz（z为阀门下方到自由液面的竖向距离）可知，在阀门未开时，位于同一高度的阀门两侧压力分别为  \n   p_A1=p_0+ρgH_A，p_B1=p_0+ρgH_B。代入数值（取p_0=101 kPa，g=9.81 m/s²）：  \n   p_A1=101+1000×9.81×1×10⁻³=110.8 kPa；  \n   p_B1=101+1000×9.81×2×10⁻³=120.6 kPa。  \n   鉴于此，阀门关闭时两侧压差为Δp=ρg(H_B−H_A)=9.81 kPa（B侧较大）。\n\n3. 打开阀门后，水将流动直至静水平衡。由“静水平衡时相通容器在同一标高处压强相等”可知，最终两缸自由液面的标高必须相同，记为H_f。\n\n4. 由体积守恒（题干给出总质量不变）可知，最终体积V_tot=V_A+V_B=0.60 m³等于两缸最终体积之和：(A_A+A_B)H_f。  \n   代入数值：(0.10+0.25)H_f=0.60 ⇒ H_f=0.60/0.35=1.714 m。\n\n5. 由步骤2同一公式，阀门位置的最终静水压力为  \n   p_f=p_0+ρgH_f=101+1000×9.81×1.714×10⁻³=117.8 kPa（绝对压强）。\n\n6. 进一步分析得：其表压为 p_f−p_0=ρgH_f=16.8 kPa。与此同时，可与初始结果对比：初始A侧为10.0 kPa(g)，B侧为19.6 kPa(g)，最终为16.8 kPa(g)。\n\n【最终裁定】阀门未开时：p_A≈110.8 kPa，p_B≈120.6 kPa；阀门开启并达到静止后，阀门处的最终压力 p_f≈117.8 kPa（表压16.8 kPa）。该结果与提供的四个选项均不完全一致。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_4aa6028335dded1f9cf117b7",
+    "correct": false,
+    "reason": "{\"correct\": true, \"reason\": \"模型预测结果的最终结论为 T3 = 657°C，与标准答案 657^\\circ C 完全一致，表达的是相同的温度值。\"}",
+    "true_answer": "657^\\circ C",
+    "model_output": "1. 根据图中的路径标注，1→2 为一条竖直线，体积保持在 V1，不随 p 变化，故该过程为等容过程。  \n2. 由图中靠近各态的温度标注可知：T1 = 37°C，T2 = 657°C。将其转为开尔文用于公式：T1 = 37 + 273 = 310 K，T2 = 657 + 273 = 930 K。  \n3. 由理想气体状态方程 pV = nRT，在等容过程中 V、n、R 不变，推出 p/T = 常量，故 p2/p1 = T2/T1。  \n4. 代入上一步的温度：p2/p1 = 930/310 = 3，可见 1→2 的压力增加为三倍，这与图中从 p1 到 p2 的竖直上升趋势一致，验证了步骤1–3的逻辑。  \n5. 再根据图中对 2→3 的明确标注“Isothermal”，可知该段为等温过程，即温度在整个路径上保持与 2 点相同。  \n6. 鉴于此，状态3的温度应与状态2完全一致，故 T3 = T2。  \n7. 将 T2 按图中所给的摄氏温度直接读取：T2 = 657°C，因 2→3 等温，故 T3 = 657°C。\n\n【最终裁定】T3 = 657°C，对应选项 A。",
+    "human_judge": "做对了，答案判断模型也给出正确结果，但是答案判断模型的返回模式出错，没有返回正确的json"
+  },
+  {
+    "problem_id": "prob_512e392ad260323d9e7922be",
+    "correct": false,
+    "reason": "模型最终结论为−28°C，而标准答案给出的是28°C，二者数值和正负号都不一致，因此不相同。",
+    "true_answer": "28^\\circ C",
+    "model_output": "1. 由题干“U形汞压差计连到密闭气室”可知，汞柱高度差h表征气体相对外界的大气压差，即 Pgas − Patm = ρgh。因两次实验“同一装置搬入冷库”，故可认定两次的Patm相同。  \n2. 由图示“h=120 mm对应冰水混合物”可知此时气体温度为T1=0°C=273 K。由于压差以“mm汞柱”计，采用常用计量 1 atm = 760 mmHg，将压力统一为“mmHg”。  \n3. 因为压差为120 mmHg，且汞面在开口端较高，说明 P1 = Patm + 120 mmHg。由此得 P1 = 760 + 120 = 880 mmHg。  \n4. 将装置搬入冷库后，题干给出“h降至30 mm”，据此 P2 = Patm + 30 mmHg = 760 + 30 = 790 mmHg。  \n5. 由“气室体积与物质量不变”及理想气体状态方程可知 P/T = 常数，故 P1/T1 = P2/T2。  \n6. 代入数值：T2 = T1 × (P2/P1) = 273 K × (790/880) = 273 × 0.897727… ≈ 245 K。  \n7. 将开尔文温度转为摄氏度：t2 = 245 − 273 ≈ −28°C。\n\n【最终裁定】A. −28°C",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_6191718b159c8ac24f9b0ec5",
+    "correct": false,
+    "reason": "标准答案是 3.9 WJ/K（即约 3.9 W/K），而模型最终结论为 7.4 W/K，二者数值明显不一致，因此模型没有做对。",
+    "true_answer": "3.9 WJ/K",
+    "model_output": "1. 由题干给出的“室温为23°C、加热器表面温度为700 K、外界温度为7°C、加热功率为2000 W，且稳态下室内把这2000 W全数散给外界”的条件可知，系统存在两段热传递：700 K → 23°C 与 23°C → 7°C；同时存在电功转化为热的过程。稳态下各段热流率均为 Q̇ = 2000 W。\n\n2. 根据不可逆热传递的熵产公式 Ṡ_gen = Q̇(1/T_c − 1/T_h)，其中 T_h 为高温端、T_c 为低温端温度，可求“加热器表面(700 K) → 室内空气(23°C=296 K)”这段的熵产：\n   Ṡ_gen,700→296 = 2000(1/296 − 1/700) W/K。\n\n3. 代入数值计算：1/296 = 0.003378，1/700 = 0.001429，二者之差为 0.001950。故\n   Ṡ_gen,700→296 = 2000 × 0.001950 = 3.90 W/K。\n\n4. 由同一公式计算“室内(296 K) → 外界(7°C=280 K)”这段不可逆传热的熵产：\n   Ṡ_gen,296→280 = 2000(1/280 − 1/296)。\n   代入数值：1/280 − 1/296 = 0.000193，故 Ṡ_gen,296→280 = 0.386 W/K。\n\n5. 由题干“电加热器输入电功率2000 W且稳态”的条件可知，加热器作为控制体只向外以 T_s=700 K 放热 Q̇=2000 W、无熵随功输入，故据熵平衡\n   0 = −Q̇/T_s + Ṡ_gen,heater，\n   从而 Ṡ_gen,heater = Q̇/T_s = 2000/700 = 2.86 W/K。\n\n6. 鉴于此，系统全部不可逆（电阻发热 + 两段有限温差传热）的总熵产生率为\n   Ṡ_gen,total = 2.86 + 3.90 + 0.386 = 7.14 W/K。\n\n7. 与给定选项比较，最接近的是 7.4 W/K。\n\n【最终裁定】选 D. 7.4 W/K。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_b7932404d1e4bef3535ed56c",
+    "correct": false,
+    "reason": "标准答案为 1.95×10^3 J（正值），模型最终结论为 −1.95×10^3 J（负值）。两者符号相反，表示的物理含义不同，因此不一致。",
+    "true_answer": "1.95 \\times 10^{3}J",
+    "model_output": "1. 根据图中路径与题干，“ac 等压、cb 绝热、ba 等容”，且循环按 a→c→b→a 进行。由 p–V 图可知：a→c 水平向右（体积增大），b→a 垂直向下（体积不变），c→b 沿绝热线向左上（体积减小、温度升高）。\n\n2. 由理想气体状态方程 pV=nRT，且“ac 等压”可知 V∝T，故\n   W_ac = ∫_a^c p dV = ∫_T_a^{T_c} p (nR/p) dT = nR(T_c−T_a)。\n\n3. 代入题给 n=3 mol、R=8.314 J/(mol·K)、T_a=300 K、T_c=492 K，\n   W_ac = 3×8.314×(492−300)\n        = 3×8.314×192\n        = 4788.864 J。\n\n4. 由“ba 等容”且图线为竖直线，知 ΔV=0，故\n   W_ba = ∫ p dV = 0。\n\n5. 由“cb 绝热”并采用热力学第一定律 ΔU = Q − W，且 Q_cb = 0，得\n   W_cb = −ΔU_cb = −nC_V(T_b − T_c)。\n   又由题给 C_p = 29.1 J/(mol·K) 与理想气体关系 C_V = C_p − R，\n   故 C_V = 29.1 − 8.314 = 20.786 J/(mol·K)。\n\n6. 代入 T_b=600 K、T_c=492 K，\n   W_cb = −3×20.786×(600−492)\n        = −3×20.786×108\n        = −6734.664 J。\n\n7. 循环总功为三段之和：\n   W_total = W_ac + W_cb + W_ba\n           = 4788.864 − 6734.664 + 0\n           = −1945.8 J。\n\n8. 由此推断，循环对外界做功为负，即外界对气体净做功约 1.95 kJ。\n\n【最终裁定】B. −1.95 × 10^3 J",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_bee1b04f8d52a38d1ae14419",
+    "correct": false,
+    "reason": "标准答案是50π rad/s^2，而模型最终结论为0 rad/s^2，二者数值明显不一致，因此模型答案错误。",
+    "true_answer": "50\\pi\\ \\mathrm{rad/s^2}",
+    "model_output": "1. 根据图中曲线趋势可知：角速度ω在0≤t<2 s恒为20 rad/s，在t=2 s发生阶跃下降，在2<t≤4 s恒为10 rad/s。  \n2. 由角加速度定义 α=dω/dt。  \n3. 鉴于此，在任一“恒定角速度”的时间区间内，dω/dt=0，即α=0。  \n4. 进一步分析，t=2 s处因角速度出现突变，α在该点不定义，但题目并未要求此时刻。  \n5. 由图末端（2~4 s）直到结束均为常值10 rad/s的事实可知，之后若无新的变化条件，则角速度继续保持常值是与已给数据最一致的延拓。  \n6. 故而在t=5 s（位于常速区间之后的时刻），满足α=dω/dt=0 rad/s^2。  \n7. 将此结论与所给选项比对，A、B、C、D均为非零值，与α=0不符。\n\n【最终裁定】角加速度α(5 s)=0 rad/s^2；所给四个选项均不正确。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_d0c6d115d9aad7467349d124",
+    "correct": false,
+    "reason": "标准答案为 1.25×10^7 J（正值），模型最终结论为 −1.25×10^7 J（负值）。两者数值大小相同但符号相反，表示的物理意义不同，因此不一致。",
+    "true_answer": "1.25 \\times 10^{7}J",
+    "model_output": "1. 由题干描述的“上升过快，几乎无热交换”可知，气球内氦气经历绝热过程，故满足绝热方程 PV^γ=常数。\n\n2. 由“helium behaves like an ideal gas”并结合理想气体的绝热性质，采用单原子理想气体的比热比 γ=5/3。\n\n3. 初态与末态已给：P1=1.00 atm，V1=2.00×10^3 m^3，T1=15.0°C；末态压力 P2=0.900 atm。\n\n4. 根据绝热关系 PV^γ=常数，得到体积变化\n   V2=V1(P1/P2)^{1/γ}\n   =2.00×10^3×(1/0.900)^{3/5}\n   ≈2.00×10^3×1.0653\n   ≈2.13×10^3 m^3。\n\n5. 理想气体内能 U=nC_VT。由状态方程 PV=nRT 得\n   U=(C_V/R)PV=PV/(γ−1)。\n   鉴于此，内能改变量\n   ΔU=(P2V2−P1V1)/(γ−1)。\n\n6. 代入数据：P1V1=1.00×2.00×10^3=2000 atm·m^3，\n   P2V2=0.900×2.13×10^3≈1917.5 atm·m^3，\n   故 P2V2−P1V1≈−82.5 atm·m^3。\n\n7. 进一步计算 ΔU=−82.5/(γ−1)=−82.5/(2/3)=−123.7 atm·m^3。\n\n8. 单位换算：1 atm·m^3=1.013×10^5 J，因而\n   ΔU≈−123.7×1.013×10^5 J≈−1.25×10^7 J。\n   符号为负，表明绝热膨胀使内能降低。\n\n【最终裁定】B. −1.25×10^7 J",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_e0b508618fcb738190334d6f",
+    "correct": false,
+    "reason": "标准答案是94N，而模型最终结论明确给出T3=100N，并称94N只是最接近但并非正确值，和标准答案不一致。",
+    "true_answer": "94N",
+    "model_output": "1. 由图中可知，第三根绳与小环相连，其方向与标注为“100 N”的箭头完全一致；题干又给出“小环很轻”，故绳与环均可视为理想，张力在绳上处处相等。  \n2. 鉴于此，第三根绳对小环的作用力大小即为绳中的张力 T3，本质上等于外部对该绳端的拉力大小。  \n3. 由受力平衡原理（ΣF=0），三根绳的张力矢量相加为零；但这并不改变各绳自身的张力大小。  \n4. 将第三根绳的张力分解：T3x = T3 cos30°，T3y = −T3 sin30°。  \n5. 与此同时，水平与竖直两根绳的张力应分别为 T1 = T3 cos30° 与 T2 = T3 sin30°，用以抵消上述分量。  \n6. 进一步分析，图上已明确给出沿第三根绳方向的拉力为 100 N；根据第1步与第5步的结论，这就是第三根绳中的张力，即 T3 = 100 N。  \n7. 校核：若取 T3 = 100 N，则 T1 = 100 cos30° ≈ 86.6 N，T2 = 100 sin30° = 50 N；两者的合力大小为 √(86.6^2 + 50^2) = 100 N，方向与第三根绳相反，满足平衡，说明推断自洽。\n\n【最终裁定】T3 = 100 N。所给选项均不符合该结论；若必须就近选择，则C项（94 N）最接近，但并非正确值。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_e640357ab139560ed5bc2b15",
+    "correct": false,
+    "reason": "标准答案给出了明确数值98 rpm，而模型预测结果的最终结论是“信息不足，无法计算具体数值”，没有给出98 rpm，因此与标准答案不一致。",
+    "true_answer": "98rmp",
+    "model_output": "1. 由题干“initially rotating at 60 rpm”可知，初始角速度为 ω0 = 60 rpm。若以国际单位制处理，则 ω0 = 60 rev/min = 1 rev/s = 2π rad/s。  \n2. 题干要求在 t = 3.0 s 时的角速度 ω(3 s)。根据角运动学基本关系，角速度的变化由角加速度的时间积分给出：ω(t) = ω0 + ∫0→t α(t′) dt′。  \n3. 鉴于此，所需的仅是“角加速度—时间曲线在 0–3 s 区间下的有向面积”。该面积给出 Δω = ∫0→3s α(t) dt（单位 rad/s）。  \n4. 进一步分析，为得到以 rpm 表示的结果，应先用上式得到 Δω(rad/s)，再将 ω(3 s) = 2π + Δω 转换为 rpm：rpm = (rad/s) × 60 / (2π)。  \n5. 与此同时，题干称“shown in Figure”，但用户所附图像为“弹簧轮—弹珠—杯子”的装置示意，并非角加速度—时间曲线，无法据此读出任何面积或分段表达式。  \n6. 由此推断，缺少“α–t 曲线”的数值信息，积分 ∫0→3s α(t) dt 无法计算，故而无法判定 ω(3 s) 的具体数值。  \n7. 综上所述，本题的数值答案取决于图中α(t)的形状与数值刻度；在当前材料下，四个选项均无法以实证方式确定对错。\n\n【最终裁定】信息不足：需提供“角加速度–时间图”的数据或分段函数后方能计算并选择正确选项。",
+    "human_judge": "图像"
+  },
+  {
+    "problem_id": "prob_f4ff6fba4a2cb3dacbde6afe",
+    "correct": false,
+    "reason": "标准答案明确为19 m/s，而模型预测结果的最终结论是“现有信息不足以确定点1的速度”，未给出与标准答案一致的数值结论，因此不一致。",
+    "true_answer": "19 m/s",
+    "model_output": "1. 由题干描述的“snapshot graph of a wave traveling”可知，我们要由某一时刻的空间位形 y(x,t0) 来求某点1的瞬时速度 vy(x1,t0)=∂y/∂t。\n2. 对于题目所述的“行波”，其一般形式可写为 y(x,t)=f(x−vt) 或 y(x,t)=f(x+vt)。由链式法则，∂y/∂t=∓v f′(ξ)，而 ∂y/∂x=f′(ξ)。鉴于此，vy=∂y/∂t=∓v∂y/∂x，其中“−”对应向+x传播，“+”对应向−x传播。\n3. 由上式可知，计算 vy 需要三个实证量：a) 波的传播方向（决定符号）；b) 点1处的空间斜率 m=∂y/∂x（由快照曲线在点1的切线斜率读出，需坐标刻度）；c) 波速 v（需由快照提供的波长与已知频率，或由时间间隔与位移读出）。\n4. 进一步分析当前给出的图像，可见其展示的是“两段绳子通过结相连”的几何示意，并未给出快照曲线 y(x,t0)、坐标刻度、传播方向或波速信息。\n5. 鉴于此，步骤2中所需的关键量 m 与 v 均无法从现有材料中确定，传播方向也无从判断。\n6. 由此推断，在缺失上述实证数据的情况下，无法对 A(274 m/s)、B(−19 m/s)、C(−4.15 m/s)、D(7.4 m/s) 做出基于证据的选择；任何数值选择都将违背“实证优先”的方法论。\n7. 同时，为便于后续判定，只要提供波的快照图（含坐标刻度与传播方向或可推断的波速），即可按公式 vy=∓v(∂y/∂x)|_1 代入数值直接得到点1的瞬时速度并比对选项。\n\n【最终裁定】现有信息不足以确定点1的速度。请提供该“波的快照曲线”（含坐标刻度、传播方向/波速），再行计算。",
+    "human_judge": "图像"
+  },
+  {
+    "problem_id": "prob_b865857a577632bea65d1a43",
+    "correct": false,
+    "reason": "标准答案明确为3.6N，而模型预测结果的最终结论是“无法唯一确定，需要补充或更正题意”，没有给出3.6N，含义与标准答案不一致，因此判定为错误。",
+    "true_answer": "3.6N",
+    "model_output": "1. 根据图中曲线趋势，a–F 图是一条过原点的直线，表明加速度 a 与所受外力 F 成正比关系：a=kF。  \n2. 由牛顿第二定律 a=F/m，可得斜率 k=a/F=1/m。  \n3. 由图在 F=1.0 N 时 a≈4.0 m/s²，故斜率 k≈4 (m·s⁻²)/N，从而质量 m≈1/k≈0.25 kg。  \n4. 鉴于此，该直线实际上对应“固定质量 m≈0.25 kg 的物体在不同 F 下的加速度”，与题干“不同质量的物体受到同一力”并不一致。  \n5. 若题干为真，则在 a–F 平面上应呈现“F 为常数”的一组数据，即 F=F₀ 的竖直线；然而图像并非竖直线，故无法从图像唯一读出“同一力”的数值 F₀。  \n6. 进一步分析，图的横轴标注上限为 1.0 N，因此若仅依据图像，本题所求的“同一力”不应超过 1.0 N；而给出的四个选项（2.5 N、2.8 N、3.6 N、3 N）均大于 1.0 N，与图像刻度不相容。  \n\n【最终裁定】依据题干与图像的现有信息，无法唯一确定该“同一力”的大小；且所给四个选项与图像刻度矛盾。请补充或更正题意。",
+    "human_judge": "答案模型认为题目错误"
+  },
+  {
+    "problem_id": "prob_c846d6f9c9f205a9925869f6",
+    "correct": false,
+    "reason": "{\"correct\": true, \"reason\": \"模型最终结论为 C. B^2 L^2 v^2 / R，与标准答案 \\\\frac{B^2 L^2 v^2}{R} 完全一致，只是书写形式不同，表达含义相同。\"}",
+    "true_answer": "\\frac{B^2 L^2 v^2}{R}",
+    "model_output": "1. 由题干描述的“回路由U形导体与可滑动导体杆构成、杆以速度 v 向右运动、磁场 B 垂直纸面向里（叉号）”以及图中L标注可知，回路中只有长度为 L 的滑动杆在磁场中作垂直于B的匀速直线运动。  \n2. 根据电磁感应的速度形式（v×B 作用于运动导体段产生感应电动势），并由图中v ⟂ B 与导体段长度为 L 可知，感生电动势大小 ε = ∮(v×B)·dl = B L v，仅由滑动杆贡献。  \n3. 由题干给出的“回路的总电阻为 R”可知，回路电流大小由欧姆定律确定：I = ε / R。  \n4. 由电路能量耗散来源为电阻热，故每秒耗散功率 P 满足焦耳定律：P = I^2 R。  \n5. 将第3步的电流代入第4步，得 P = (ε/R)^2 R = ε^2 / R。  \n6. 进一步把第2步的 ε 代入，得到 P = (B L v)^2 / R = B^2 L^2 v^2 / R。  \n7. 与备选项比较，唯一一致的是 C 项。\n\n【最终裁定】C. B^2 L^2 v^2 / R",
+    "human_judge": "做对了，答案判断模型也给出正确结果，但是答案判断模型的返回模式出错，没有返回正确的json"
+  },
+  {
+    "problem_id": "prob_d0114dbae221bc1965cf1327",
+    "correct": false,
+    "reason": "{\"correct\": true, \"reason\": \"模型最终结论为79.0°，与标准答案79.0^\\circ一致，表达的是同一个结果。\"}",
+    "true_answer": "79.0^\\circ",
+    "model_output": "1. 根据图中粗线与坐标原点相连且在 sinθ=1 处取到纵轴上限 β_s=80.0 rad，可知 β 与 sinθ 呈线性关系：β=β_s sinθ。  \n2. 由题干给出的“双缝干涉并含参数 β”的设定，极小由衍射包络决定，其条件为 sinβ=0，即 β=mπ（m=1,2,…）。  \n3. 将步骤1中的关系代入极小条件，得 sinθ_m = β/β_s = mπ/β_s。  \n4. 由于物理上必须满足 sinθ_m ≤ 1，故 mπ/β_s ≤ 1。由此得到 m ≤ β_s/π = 80/π ≈ 25.46。  \n5. 因 m 为整数，最大 m 为 25。  \n6. 于是最大极小角对应 sinθ_max = 25π/80 ≈ 0.9817477。  \n7. 求角度 θ_max = arcsin(0.9817477) ≈ 78.9°。题干又说明“没有干涉极大被衍射极小完全消去”，因此上述角度即为可见的最大极小角。\n\n【最终裁定】C. 79.0°",
+    "human_judge": "做对了，答案判断模型也给出正确结果，但是答案判断模型的返回模式出错，没有返回正确的json"
+  },
+  {
+    "problem_id": "prob_8e43746efbb2a57ac68105ff",
+    "correct": false,
+    "reason": "标准答案为 -205 N，表示F_x沿负x方向；模型最终结论为 +205 N（沿+x方向）。两者大小相同但方向相反，因此不一致。",
+    "true_answer": "-205 N",
+    "model_output": "1. 由题干给出的几何关系与图示坐标系可知：入口1的速度沿+x方向，出口2竖直向下（-y方向），因此仅入口截面在x方向产生压力作用；重力忽略。  \n2. 对肘管内流体取定常控制体，按x方向写动量方程：∑F_x = ṁ(V2x − V1x)。其中外力包含入口压力作用p1A（沿+x）与管壁对流体的约束力R_x。  \n3. 由题干“内径4 cm、质量流量10 kg/s、工质为20°C水（可视为不可压）”可得流速：A = πD^2/4 = π(0.04)^2/4 = 1.2566×10^-3 m^2，V = ṁ/(ρA) ≈ 10/(1000×1.2566×10^-3) = 7.96 m/s。于是动量通量在x向的改变为 ṁ(V2x − V1x) = 10(0 − 7.96) = −79.6 N。  \n4. 由图示与题意，压力应取相对于环境的大气压的有效值；出口在x向无投影，故仅入口压力产生x向力。有效入口压力 p1,eff = 200 kPa − 100 kPa = 100 kPa，其x向压力力为 p1,eff A = 100000×1.2566×10^-3 = 125.7 N（沿+x）。  \n5. 将第3、4步代入动量方程：p1,eff A + R_x = −79.6 N，得 R_x = −79.6 − 125.7 = −205.3 N。该符号表明管壁对流体的作用力指向 −x。  \n6. 由牛顿第三定律，流体对肘管（亦即锚固点需承担）的反作用为 F_x = −R_x = +205.3 N，方向沿+x。  \n7. 进一步验证方向：入口压力推肘管向−x，而流体x动量减少同样产生指向−x的作用；因此锚固力应向+x以平衡，和计算一致。\n\n【最终裁定】D. 205 N（锚固力沿 +x 方向）",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_03b3f2c9efdb85d74c28155b",
+    "correct": false,
+    "reason": "标准答案是56.0 kJ/kg，而模型最终结论为60.6 kJ/kg，数值不一致，不能视为相同答案。",
+    "true_answer": "56.0 kJ/kg",
+    "model_output": "1. 由题干给出“多变过程，n=1.2”，并知为封闭系统气缸—活塞内的氮气，初态 P1=1500 kPa、T1=750 K，末态 P2=750 kPa。对理想气体的多变过程，依据 PV^n=常数 与 理想气体方程 PV=RT，可得温度与压力的关系 T·P^{(1-n)/n}=常数。\n\n2. 鉴于此：T2/T1=(P2/P1)^{(n-1)/n}。代入 P2/P1=0.5、n=1.2 得 (n−1)/n=0.2/1.2=1/6，因此\n   T2=750×0.5^{1/6}=750×0.891≈668.3 K。\n\n3. 由此推得温度变化 ΔT=T2−T1≈668.3−750=−81.7 K，为降温过程。\n\n4. 对封闭系统应用能量守恒：比热传递 q=Δu+w。理想气体在多变过程中的比功 w=∫P dv=[P2v2−P1v1]/(1−n)。又由 Pv=RT 得 Piv_i=RT_i，因此 w=R(T2−T1)/(1−n)=RΔT/(1−n)。\n\n5. 同时，内能变化 Δu=cvΔT。故 q=cvΔT+RΔT/(1−n)=ΔT[cv+R/(1−n)]。\n\n6. 介质为氮气，取其标准性质：R=0.2968 kJ/(kg·K)，比热比 k≈1.4，从而 cv=R/(k−1)=0.2968/0.4=0.742 kJ/(kg·K)；并且 R/(1−n)=0.2968/(−0.2)=−1.484 kJ/(kg·K)。代入得\n   q=ΔT(0.742−1.484)=ΔT(−0.742)=−81.7×(−0.742)≈60.6 kJ/kg。\n\n7. 进一步分析，q>0 表明在膨胀降温的同时系统从外界吸热。\n\n【最终裁定】q≈60.6 kJ/kg，选项A。",
+    "human_judge": "做错了"
+  },
+  {
+    "problem_id": "prob_9eb26300277ef595e7f345ae",
+    "correct": false,
+    "reason": "模型输出的是网页超时错误信息，没有给出题目的最终数值结论；标准答案是+11.0 s，因此不一致。",
+    "true_answer": "+11.0 s",
+    "model_output": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>synai996.space | 524: A timeout occurred</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n                <span class=\"inline-block\">A timeout occurred</span>\n                <span class=\"code-label\">Error code 524</span>\n            </h1>\n            <div>\n                Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=synai996.space\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-04-09 08:28:40 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                    <div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Browser\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&#38;utm_campaign=synai996.space\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Amsterdam</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=synai996.space\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n  </a>\n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n  \n</div>\n                    <div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">synai996.space</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n  \n    Host\n  \n  </h3>\n  \n  <span class=\"leading-1.3 text-2xl text-red-error\">Error</span>\n  \n</div>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"w-240 lg:w-full mx-auto mb-8 lg:px-8\">\n            <div class=\"clearfix\">\n                <div class=\"w-1/2 md:w-full float-left pr-6 md:pb-10 md:pr-0 leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What happened?</h2>\n                    <p class=\"mb-2\">The origin web server timed out responding to this request.</p><p>The likely cause is an overloaded background task, database or application, stressing the resources on the host web server.</p>\n                </div>\n                <div class=\"w-1/2 md:w-full float-left leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What can I do?</h2>\n                    \n              <h3 class=\"text-15 font-semibold mb-2\">If you're a visitor of this website:</h3>\n              <p class=\"mb-6\">Please try again in a few minutes.</p>\n\n              <h3 class=\"text-15 font-semibold mb-2\">If you're the owner of this website:</h3>\n              <p>Please refer to the <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/\">Error 524</a> article:</p>\n              <ul class=\"ml-4\">\n                <li>Contact your hosting provider; check for long-running processes or an overloaded web server.</li>\n                <li>Use status polling of large HTTP processes to avoid this error.</li>\n                <li>Run the long-running scripts on a <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/dns/proxy-status/#dns-only-records\">grey-clouded subdomain</a>.</li>\n                <li>Enterprise customers can <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/#resolution-on-cloudflare\">increase the timeout setting</a> globally or for specific requests using Cache Rules.</li>\n              </ul>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300\">\n    <p class=\"text-13\">\n      <span class=\"cf-footer-item sm:block sm:mb-1\">Cloudflare Ray ID: <strong class=\"font-semibold\">9e9820a9dc930b6e</strong></span>\n      <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      <span id=\"cf-footer-item-ip\" class=\"cf-footer-item hidden sm:block sm:mb-1\">\n        Your IP:\n        <button type=\"button\" id=\"cf-footer-ip-reveal\" class=\"cf-footer-ip-reveal-btn\">Click to reveal</button>\n        <span class=\"hidden\" id=\"cf-footer-ip\">121.46.19.1</span>\n        <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n      </span>\n      <span class=\"cf-footer-item sm:block sm:mb-1\"><span>Performance &amp; security by</span> <a rel=\"noopener noreferrer\" href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&#38;utm_campaign=synai996.space\" id=\"brand_link\" target=\"_blank\">Cloudflare</a></span>\n      \n    </p>\n    <script>(function(){function d(){var b=a.getElementById(\"cf-footer-item-ip\"),c=a.getElementById(\"cf-footer-ip-reveal\");b&&\"classList\"in b&&(b.classList.remove(\"hidden\"),c.addEventListener(\"click\",function(){c.classList.add(\"hidden\");a.getElementById(\"cf-footer-ip\").classList.remove(\"hidden\")}))}var a=document;document.addEventListener&&a.addEventListener(\"DOMContentLoaded\",d)})();</script>\n  </div><!-- /.error-footer -->\n\n    </div>\n</div>\n</body>\n</html>",
+    "human_judge": "模型输出的是网页超时错误信息，没有给出题目的最终数值结论"
+  }
+]
